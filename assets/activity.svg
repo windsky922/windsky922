@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="122" viewBox="0 0 840 122" role="img" aria-label="GitHub 公开统计，2026 年 12 月 30 日。10 个公开仓库，3 个置顶项目，年内有贡献的日期共 8 天。">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#0d172b"/><stop offset="1" stop-color="#192e54"/></linearGradient>
+    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#a6dbff"/><stop offset="1" stop-color="#678af6"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="121" rx="12" fill="url(#sky)" stroke="#354867"/>
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#f0f6ff">
+    <text x="24" y="30" font-size="15" fill="#a7c5eb" letter-spacing="1.5">GITHUB　/　2026.12.30</text>
+    <text x="24" y="73" font-weight="600" font-size="34">10</text><text x="24" y="102" font-size="17" fill="#ccdaf5">公开仓库</text>
+    <text x="166" y="73" font-weight="600" font-size="34">3</text><text x="166" y="102" font-size="17" fill="#ccdaf5">置顶项目</text>
+    <text x="308" y="73" font-weight="600" font-size="34">8</text><text x="308" y="102" font-size="17" fill="#ccdaf5">年度活跃天数</text>
+    <path d="M151 51v49m141-49v49M454 22v78" stroke="#3b4e72"/>
+    <text x="484" y="30" font-size="15" fill="#c3d5ef">每月有贡献的天数</text>
+    <rect x="484" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="492.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">1</text>
+    <rect x="512" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="520.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">2</text>
+    <rect x="540" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="548.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">3</text>
+    <rect x="568" y="41" width="17" height="40" rx="1.5" fill="url(#bar)"/><text x="576.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">4</text>
+    <rect x="596" y="71" width="17" height="10" rx="1.5" fill="url(#bar)"/><text x="604.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">5</text>
+    <rect x="624" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="632.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">6</text>
+    <rect x="652" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="660.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">7</text>
+    <rect x="680" y="71" width="17" height="10" rx="1.5" fill="url(#bar)"/><text x="688.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">8</text>
+    <rect x="708" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="716.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">9</text>
+    <rect x="736" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="744.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">10</text>
+    <rect x="764" y="78" width="17" height="3" rx="1.5" fill="#486084"/><text x="772.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">11</text>
+    <rect x="792" y="61" width="17" height="20" rx="1.5" fill="#ffb398"/><text x="800.5" y="103" font-size="13" text-anchor="middle" fill="#a6bdda">12</text>
+  </g>
+</svg>

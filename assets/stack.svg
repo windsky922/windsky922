@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" role="img" aria-label="Python, FastAPI, TypeScript, Node.js, GitHub Actions">
+  <g transform="translate(0,1)">
+    <rect width="137" height="50" rx="10" fill="#131e32" stroke="#304360"/>
+    <g transform="translate(12,9)"><path fill="#6bb6f5" d="M16 2C9 2 9 4 9 9h8v2H5C0 11 1 23 5 23h3v-4q0-4 5-4h7q3 0 3-4V6q0-4-7-4Z"/><path fill="#ffda68" d="M16 30c7 0 7-2 7-7h-8v-2h12c5 0 4-12 0-12h-3v4q0 4-5 4h-7q-3 0-3 4v5q0 4 7 4Z"/><circle cx="13" cy="6" r="1.6" fill="#152137"/><circle cx="19" cy="26" r="1.6" fill="#152137"/></g>
+    <text x="54" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#e2edff">Python</text>
+  </g>
+  <g transform="translate(150,1)">
+    <rect width="140" height="50" rx="10" fill="#131e32" stroke="#304360"/>
+    <g transform="translate(12,9)"><circle cx="16" cy="16" r="14" fill="#20b6a0"/><path d="M17 4 8 18h7v10l9-15h-7Z" fill="white"/></g>
+    <text x="54" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#e2edff">FastAPI</text>
+  </g>
+  <g transform="translate(303,1)">
+    <rect width="168" height="50" rx="10" fill="#131e32" stroke="#304360"/>
+    <g transform="translate(12,9)"><rect x="2" y="2" width="28" height="28" rx="3" fill="#3178c6"/><text x="6" y="25" font-size="16" font-family="Arial" font-weight="700" fill="white">TS</text></g>
+    <text x="54" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#e2edff">TypeScript</text>
+  </g>
+  <g transform="translate(484,1)">
+    <rect width="136" height="50" rx="10" fill="#131e32" stroke="#304360"/>
+    <g transform="translate(12,9)"><path d="m16 2 13 7v14l-13 7-13-7V9Z" fill="none" stroke="#87cf76" stroke-width="2.4"/><text x="6" y="21" font-size="15" font-family="Arial" font-weight="700" fill="#87cf76">JS</text></g>
+    <text x="54" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#e2edff">Node.js</text>
+  </g>
+  <g transform="translate(633,1)">
+    <rect width="206" height="50" rx="10" fill="#131e32" stroke="#304360"/>
+    <g transform="translate(12,9)"><g stroke="#88c6ff" fill="none" stroke-width="2.1" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M10 18v4q0 3 3 3h6M18 10h4"/><circle cx="25" cy="10" r="3.5"/><circle cx="24" cy="25" r="5"/></g><path d="M8 6v8l6-4Z" fill="#88c6ff"/></g>
+    <text x="54" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#e2edff">GitHub Actions</text>
+  </g>
+</svg>
